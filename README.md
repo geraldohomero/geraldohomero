@@ -10,10 +10,6 @@
   <a href="https://linkedin.com/in/geraldohomero/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-[![GitHub stats](https://github-stats-extended.vercel.app/api?username=geraldohomero&theme=dark_github)](https://github.com/stats-organization/github-stats-extended)
-
----
-
 ### Featured Projects
 
 <table width="100%">
